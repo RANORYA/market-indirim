@@ -1,0 +1,27 @@
+name: apk-olustur
+on:
+  workflow_dispatch:
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - uses: actions/setup-java@v4
+        with: {distribution: temurin, java-version: 17}
+      - name: Projeyi hazırla
+        run: |
+          npx --yes create-expo-app@latest market --template blank
+          cp uygulama/App.js market/App.js
+          sed -i "s#KULLANICI/DEPO#${GITHUB_REPOSITORY}#; s#/main/#/${GITHUB_REF_NAME}/#" market/App.js
+          cd market
+          npx expo install expo-notifications @react-native-async-storage/async-storage
+          node -e "const f=require('./app.json');f.expo.name='Market İndirim';f.expo.android={...f.expo.android,package:'com.marketindirim.app'};f.expo.plugins=[...(f.expo.plugins||[]),'expo-notifications'];require('fs').writeFileSync('app.json',JSON.stringify(f))"
+          npx expo prebuild -p android
+      - name: APK derle
+        run: cd market/android && ./gradlew assembleRelease
+      - uses: actions/upload-artifact@v4
+        with:
+          name: market-indirim-apk
+          path: market/android/app/build/outputs/apk/release/app-release.apk
