@@ -1,1 +1,326 @@
-[]
+[
+ {
+  "id": "BİM-2026-12-01-https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?top=1&Bim_AktuelTarihKey=1730",
+  "market": "BİM",
+  "baslik": "01-31 Aralık",
+  "baslangic": "2026-12-01",
+  "bitis": "2026-12-31",
+  "tahmini": false,
+  "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?top=1&Bim_AktuelTarihKey=1730"
+ },
+ {
+  "id": "BİM-2026-12-01-https://www.bim.com.tr/Categories/680/afisler.aspx?top=1&Bim_AfisKey=1729",
+  "market": "BİM",
+  "baslik": "01-31 Aralık",
+  "baslangic": "2026-12-01",
+  "bitis": "2026-12-31",
+  "tahmini": false,
+  "url": "https://www.bim.com.tr/Categories/680/afisler.aspx?top=1&Bim_AfisKey=1729"
+ },
+ {
+  "id": "BİM-2026-12-01-https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1730",
+  "market": "BİM",
+  "baslik": "01-31 Aralık",
+  "baslangic": "2026-12-01",
+  "bitis": "2026-12-31",
+  "tahmini": false,
+  "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1730"
+ },
+ {
+  "id": "BİM-2026-12-04-https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?top=1&Bim_AktuelTarihKey=1735",
+  "market": "BİM",
+  "baslik": "04-31 Aralık",
+  "baslangic": "2026-12-04",
+  "bitis": "2026-12-31",
+  "tahmini": false,
+  "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?top=1&Bim_AktuelTarihKey=1735"
+ },
+ {
+  "id": "BİM-2026-12-04-https://www.bim.com.tr/Categories/680/afisler.aspx?top=1&Bim_AfisKey=1730",
+  "market": "BİM",
+  "baslik": "04-31 Aralık",
+  "baslangic": "2026-12-04",
+  "bitis": "2026-12-31",
+  "tahmini": false,
+  "url": "https://www.bim.com.tr/Categories/680/afisler.aspx?top=1&Bim_AfisKey=1730"
+ },
+ {
+  "id": "BİM-2026-12-04-https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1735",
+  "market": "BİM",
+  "baslik": "04-31 Aralık",
+  "baslangic": "2026-12-04",
+  "bitis": "2026-12-31",
+  "tahmini": false,
+  "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1735"
+ },
+ {
+  "id": "BİM-2026-12-16-https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?top=1&Bim_AktuelTarihKey=1732",
+  "market": "BİM",
+  "baslik": "16 Aralık Çarşamba",
+  "baslangic": "2026-12-16",
+  "bitis": "2026-12-22",
+  "tahmini": true,
+  "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?top=1&Bim_AktuelTarihKey=1732"
+ },
+ {
+  "id": "BİM-2026-12-16-https://www.bim.com.tr/Categories/680/afisler.aspx?top=1&Bim_AfisKey=1726",
+  "market": "BİM",
+  "baslik": "16 Aralık Çarşamba",
+  "baslangic": "2026-12-16",
+  "bitis": "2026-12-22",
+  "tahmini": true,
+  "url": "https://www.bim.com.tr/Categories/680/afisler.aspx?top=1&Bim_AfisKey=1726"
+ },
+ {
+  "id": "BİM-2026-12-16-https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1732",
+  "market": "BİM",
+  "baslik": "16 Aralık Çarşamba",
+  "baslangic": "2026-12-16",
+  "bitis": "2026-12-22",
+  "tahmini": true,
+  "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1732"
+ },
+ {
+  "id": "BİM-2026-12-18-https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?top=1&Bim_AktuelTarihKey=1733",
+  "market": "BİM",
+  "baslik": "18 Aralık Cuma",
+  "baslangic": "2026-12-18",
+  "bitis": "2026-12-24",
+  "tahmini": true,
+  "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?top=1&Bim_AktuelTarihKey=1733"
+ },
+ {
+  "id": "BİM-2026-12-18-https://www.bim.com.tr/Categories/680/afisler.aspx?top=1&Bim_AfisKey=1727",
+  "market": "BİM",
+  "baslik": "18 Aralık Cuma",
+  "baslangic": "2026-12-18",
+  "bitis": "2026-12-24",
+  "tahmini": true,
+  "url": "https://www.bim.com.tr/Categories/680/afisler.aspx?top=1&Bim_AfisKey=1727"
+ },
+ {
+  "id": "BİM-2026-12-18-https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1733",
+  "market": "BİM",
+  "baslik": "18 Aralık Cuma",
+  "baslangic": "2026-12-18",
+  "bitis": "2026-12-24",
+  "tahmini": true,
+  "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1733"
+ },
+ {
+  "id": "BİM-2026-12-19-https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?top=1&Bim_AktuelTarihKey=1742",
+  "market": "BİM",
+  "baslik": "19-25 Aralık",
+  "baslangic": "2026-12-19",
+  "bitis": "2026-12-25",
+  "tahmini": false,
+  "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?top=1&Bim_AktuelTarihKey=1742"
+ },
+ {
+  "id": "BİM-2026-12-19-https://www.bim.com.tr/Categories/680/afisler.aspx?top=1&Bim_AfisKey=1745",
+  "market": "BİM",
+  "baslik": "19-25 Aralık",
+  "baslangic": "2026-12-19",
+  "bitis": "2026-12-25",
+  "tahmini": false,
+  "url": "https://www.bim.com.tr/Categories/680/afisler.aspx?top=1&Bim_AfisKey=1745"
+ },
+ {
+  "id": "BİM-2026-12-19-https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1742",
+  "market": "BİM",
+  "baslik": "19-25 Aralık",
+  "baslangic": "2026-12-19",
+  "bitis": "2026-12-25",
+  "tahmini": false,
+  "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1742"
+ },
+ {
+  "id": "BİM-2026-12-20-https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?top=1&Bim_AktuelTarihKey=1734",
+  "market": "BİM",
+  "baslik": "20 Aralık Pazar",
+  "baslangic": "2026-12-20",
+  "bitis": "2026-12-26",
+  "tahmini": true,
+  "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?top=1&Bim_AktuelTarihKey=1734"
+ },
+ {
+  "id": "BİM-2026-12-20-https://www.bim.com.tr/Categories/680/afisler.aspx?top=1&Bim_AfisKey=1728",
+  "market": "BİM",
+  "baslik": "20 Aralık Pazar",
+  "baslangic": "2026-12-20",
+  "bitis": "2026-12-26",
+  "tahmini": true,
+  "url": "https://www.bim.com.tr/Categories/680/afisler.aspx?top=1&Bim_AfisKey=1728"
+ },
+ {
+  "id": "BİM-2026-12-20-https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1734",
+  "market": "BİM",
+  "baslik": "20 Aralık Pazar",
+  "baslangic": "2026-12-20",
+  "bitis": "2026-12-26",
+  "tahmini": true,
+  "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1734"
+ },
+ {
+  "id": "BİM-2026-12-22-https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?top=1&Bim_AktuelTarihKey=1737",
+  "market": "BİM",
+  "baslik": "22 Aralık Salı",
+  "baslangic": "2026-12-22",
+  "bitis": "2026-12-28",
+  "tahmini": true,
+  "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?top=1&Bim_AktuelTarihKey=1737"
+ },
+ {
+  "id": "BİM-2026-12-22-https://www.bim.com.tr/Categories/680/afisler.aspx?top=1&Bim_AfisKey=1733",
+  "market": "BİM",
+  "baslik": "22 Aralık Salı",
+  "baslangic": "2026-12-22",
+  "bitis": "2026-12-28",
+  "tahmini": true,
+  "url": "https://www.bim.com.tr/Categories/680/afisler.aspx?top=1&Bim_AfisKey=1733"
+ },
+ {
+  "id": "BİM-2026-12-22-https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1737",
+  "market": "BİM",
+  "baslik": "22 Aralık Salı",
+  "baslangic": "2026-12-22",
+  "bitis": "2026-12-28",
+  "tahmini": true,
+  "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1737"
+ },
+ {
+  "id": "BİM-2026-12-23-https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?top=1&Bim_AktuelTarihKey=1738",
+  "market": "BİM",
+  "baslik": "23 Aralık Çarşamba",
+  "baslangic": "2026-12-23",
+  "bitis": "2026-12-29",
+  "tahmini": true,
+  "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?top=1&Bim_AktuelTarihKey=1738"
+ },
+ {
+  "id": "BİM-2026-12-23-https://www.bim.com.tr/Categories/680/afisler.aspx?top=1&Bim_AfisKey=1734",
+  "market": "BİM",
+  "baslik": "23 Aralık Çarşamba",
+  "baslangic": "2026-12-23",
+  "bitis": "2026-12-29",
+  "tahmini": true,
+  "url": "https://www.bim.com.tr/Categories/680/afisler.aspx?top=1&Bim_AfisKey=1734"
+ },
+ {
+  "id": "BİM-2026-12-23-https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1738",
+  "market": "BİM",
+  "baslik": "23 Aralık Çarşamba",
+  "baslangic": "2026-12-23",
+  "bitis": "2026-12-29",
+  "tahmini": true,
+  "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1738"
+ },
+ {
+  "id": "BİM-2026-12-25-https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?top=1&Bim_AktuelTarihKey=1739",
+  "market": "BİM",
+  "baslik": "25 Aralık Cuma",
+  "baslangic": "2026-12-25",
+  "bitis": "2026-12-31",
+  "tahmini": true,
+  "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?top=1&Bim_AktuelTarihKey=1739"
+ },
+ {
+  "id": "BİM-2026-12-25-https://www.bim.com.tr/Categories/680/afisler.aspx?top=1&Bim_AfisKey=1735",
+  "market": "BİM",
+  "baslik": "25 Aralık Cuma",
+  "baslangic": "2026-12-25",
+  "bitis": "2026-12-31",
+  "tahmini": true,
+  "url": "https://www.bim.com.tr/Categories/680/afisler.aspx?top=1&Bim_AfisKey=1735"
+ },
+ {
+  "id": "BİM-2026-12-25-https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1739",
+  "market": "BİM",
+  "baslik": "25 Aralık Cuma",
+  "baslangic": "2026-12-25",
+  "bitis": "2026-12-31",
+  "tahmini": true,
+  "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1739"
+ },
+ {
+  "id": "BİM-2026-12-27-https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?top=1&Bim_AktuelTarihKey=1740",
+  "market": "BİM",
+  "baslik": "27 Aralık Pazar",
+  "baslangic": "2026-12-27",
+  "bitis": "2027-01-02",
+  "tahmini": true,
+  "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?top=1&Bim_AktuelTarihKey=1740"
+ },
+ {
+  "id": "BİM-2026-12-27-https://www.bim.com.tr/Categories/680/afisler.aspx?top=1&Bim_AfisKey=1736",
+  "market": "BİM",
+  "baslik": "27 Aralık Pazar",
+  "baslangic": "2026-12-27",
+  "bitis": "2027-01-02",
+  "tahmini": true,
+  "url": "https://www.bim.com.tr/Categories/680/afisler.aspx?top=1&Bim_AfisKey=1736"
+ },
+ {
+  "id": "BİM-2026-12-27-https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1740",
+  "market": "BİM",
+  "baslik": "27 Aralık Pazar",
+  "baslangic": "2026-12-27",
+  "bitis": "2027-01-02",
+  "tahmini": true,
+  "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1740"
+ },
+ {
+  "id": "BİM-2026-12-29-https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?top=1&Bim_AktuelTarihKey=1744",
+  "market": "BİM",
+  "baslik": "29 Aralık Salı",
+  "baslangic": "2026-12-29",
+  "bitis": "2027-01-04",
+  "tahmini": true,
+  "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?top=1&Bim_AktuelTarihKey=1744"
+ },
+ {
+  "id": "BİM-2026-12-29-https://www.bim.com.tr/Categories/680/afisler.aspx?top=1&Bim_AfisKey=1740",
+  "market": "BİM",
+  "baslik": "29 Aralık Salı",
+  "baslangic": "2026-12-29",
+  "bitis": "2027-01-04",
+  "tahmini": true,
+  "url": "https://www.bim.com.tr/Categories/680/afisler.aspx?top=1&Bim_AfisKey=1740"
+ },
+ {
+  "id": "BİM-2026-12-29-https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1744",
+  "market": "BİM",
+  "baslik": "29 Aralık Salı",
+  "baslangic": "2026-12-29",
+  "bitis": "2027-01-04",
+  "tahmini": true,
+  "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1744"
+ },
+ {
+  "id": "BİM-2026-12-30-https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?top=1&Bim_AktuelTarihKey=1743",
+  "market": "BİM",
+  "baslik": "30 Aralık Çarşamba",
+  "baslangic": "2026-12-30",
+  "bitis": "2027-01-05",
+  "tahmini": true,
+  "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?top=1&Bim_AktuelTarihKey=1743"
+ },
+ {
+  "id": "BİM-2026-12-30-https://www.bim.com.tr/Categories/680/afisler.aspx?top=1&Bim_AfisKey=1741",
+  "market": "BİM",
+  "baslik": "30 Aralık Çarşamba",
+  "baslangic": "2026-12-30",
+  "bitis": "2027-01-05",
+  "tahmini": true,
+  "url": "https://www.bim.com.tr/Categories/680/afisler.aspx?top=1&Bim_AfisKey=1741"
+ },
+ {
+  "id": "BİM-2026-12-30-https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1743",
+  "market": "BİM",
+  "baslik": "30 Aralık Çarşamba",
+  "baslangic": "2026-12-30",
+  "bitis": "2027-01-05",
+  "tahmini": true,
+  "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1743"
+ }
+]
