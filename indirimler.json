@@ -1,32 +1,5 @@
 [
  {
-  "id": "BİM-2026-12-26-https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?top=1&Bim_AktuelTarihKey=1741",
-  "market": "BİM",
-  "baslik": "26 Aralık-01 Ocak",
-  "baslangic": "2026-12-26",
-  "bitis": "2027-01-01",
-  "tahmini": true,
-  "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?top=1&Bim_AktuelTarihKey=1741"
- },
- {
-  "id": "BİM-2026-12-26-https://www.bim.com.tr/Categories/680/afisler.aspx?top=1&Bim_AfisKey=1743",
-  "market": "BİM",
-  "baslik": "26 Aralık-01 Ocak",
-  "baslangic": "2026-12-26",
-  "bitis": "2027-01-01",
-  "tahmini": true,
-  "url": "https://www.bim.com.tr/Categories/680/afisler.aspx?top=1&Bim_AfisKey=1743"
- },
- {
-  "id": "BİM-2026-12-26-https://www.bim.com.tr/categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1741",
-  "market": "BİM",
-  "baslik": "26 Aralık-01 Ocak",
-  "baslangic": "2026-12-26",
-  "bitis": "2027-01-01",
-  "tahmini": true,
-  "url": "https://www.bim.com.tr/categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1741"
- },
- {
   "id": "BİM-2026-12-27-https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?top=1&Bim_AktuelTarihKey=1740",
   "market": "BİM",
   "baslik": "27 Aralık Pazar",
@@ -142,6 +115,33 @@
   "bitis": "2027-01-07",
   "tahmini": true,
   "url": "https://www.bim.com.tr/categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1745"
+ },
+ {
+  "id": "BİM-2027-01-02-https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?top=1&Bim_AktuelTarihKey=1756",
+  "market": "BİM",
+  "baslik": "02-08 Ocak",
+  "baslangic": "2027-01-02",
+  "bitis": "2027-01-08",
+  "tahmini": false,
+  "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?top=1&Bim_AktuelTarihKey=1756"
+ },
+ {
+  "id": "BİM-2027-01-02-https://www.bim.com.tr/Categories/680/afisler.aspx?top=1&Bim_AfisKey=1756",
+  "market": "BİM",
+  "baslik": "02-08 Ocak",
+  "baslangic": "2027-01-02",
+  "bitis": "2027-01-08",
+  "tahmini": false,
+  "url": "https://www.bim.com.tr/Categories/680/afisler.aspx?top=1&Bim_AfisKey=1756"
+ },
+ {
+  "id": "BİM-2027-01-02-https://www.bim.com.tr/categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1756",
+  "market": "BİM",
+  "baslik": "02-08 Ocak",
+  "baslangic": "2027-01-02",
+  "bitis": "2027-01-08",
+  "tahmini": false,
+  "url": "https://www.bim.com.tr/categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1756"
  },
  {
   "id": "BİM-2027-01-03-https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?top=1&Bim_AktuelTarihKey=1746",
